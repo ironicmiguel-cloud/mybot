@@ -1,0 +1,10 @@
+{
+  "name": "mybot",
+  "version": "1.0.0",
+  "main": "imagebot.js",
+  "dependencies": {
+    "node-telegram-bot-api": "*",
+    "cloudinary": "*",
+    "jimp": "*"
+  }
+}
